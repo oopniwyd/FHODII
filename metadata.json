@@ -1,0 +1,6 @@
+{
+  "name": "متجر دَا — fahad",
+  "description": "متجر دَا للأزياء الكاجوال والتيشيرتات والساعات الرجالية بتصميم بنفسجي داكن وتجربة جوال أول.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
